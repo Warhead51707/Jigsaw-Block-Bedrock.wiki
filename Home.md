@@ -6,6 +6,6 @@ Jigsaw Block Bedrock is a scripting library and standalone Add-On for Minecraft 
 # ❗ Where can I get help/track updates for the library?
 To get help with issues you are having with the library, please use any of the following resources:
 
-**Resources**
+### Resources
 - [Discord Server](https://discord.gg/rHPDXp5xPB)
 - [Issues Page](https://github.com/Warhead51707/Jigsaw-Block-Bedrock/issues)
