@@ -65,3 +65,6 @@ Please specify a Y (yes) or an N (no) if you would like to include our example s
 ![scriptupdate](https://i.imgur.com/wzHa2Yv.png)
 
 Finally, you will be prompted on whether this installation is an update to a current one or not. If this is your first time installing JBB via exe/script, please specify `N`.
+
+# 🎉 Annnd.... that's it!
+If you had trouble with any installation method specified on this page, please refer to our resources on the wiki homepage.
