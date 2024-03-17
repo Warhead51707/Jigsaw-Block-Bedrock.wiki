@@ -48,6 +48,10 @@ Jigsaw Block Bedrock offers 4 different methods of installation.
 - Manual Install: If none of these options appeal/work for you, manual installation is also an option. This project was created using [bridge. V2](https://bridge-core.app/) and was developed primarily in Typescript. Keep in mind that the Typescript must be compiled into Javascript before trying to manually install the library.
 
 # 📜 EXE/Script Installation Guide
+
+⚠️ STAY CAUTIOUS ⚠️
+Since this installation method involves an early access build script, we caution you to **make a copy of your add-on** as a backup before proceeding with this method. We are confident in the script and we want you to stay safe when dealing with our install script.
+
 Upon running the exe or install script, you will be greeted with the following screen:
 
 ![scriptwelcomescreen](https://i.imgur.com/NlUHyPk.png)
