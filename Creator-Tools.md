@@ -5,6 +5,10 @@ To place a template pool, use the library's built in scriptevents. Refer to the 
 
 example: `/scriptevent jigsaw:place den:start 7 ~ ~ ~`
 
+If you choose not to use the command, you can also place a template pool via a jigsaw block. To place a template pool with a jigsaw block, please make sure your jigsaw is configured with the template pool name and any other data to make the connection valid. Finally, turn on the `generate` toggle and specify how many levels you want in the jigsaw structure.
+
+![example](https://i.imgur.com/6Dmekxw.png)
+
 # 📝 Macros
 Macros provide creators a way to copy the data from a configured jigsaw block to any placed jigsaw. 
 
