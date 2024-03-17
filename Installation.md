@@ -62,6 +62,6 @@ It will now prompt you for the **full path** to your project's resource pack. On
 
 Please specify a Y (yes) or an N (no) if you would like to include our example structures and their template pools. Currently, there are two examples that you will receive if you enable this option: a complex jigsaw structure and a simple jigsaw structure. You can find their corresponding build world files in the `structures/jigsaw/tests` directory. **If you're going into a example build world, please make sure that the Add-On is applied to the world in the world settings**.
 
-![scriptupdate}(https://i.imgur.com/wzHa2Yv.png)
+![scriptupdate](https://i.imgur.com/wzHa2Yv.png)
 
 Finally, you will be prompted on whether this installation is an update to a current one or not. If this is your first time installing JBB via exe/script, please specify `N`.
