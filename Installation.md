@@ -1,6 +1,6 @@
 # 🛠️ Prerequisites
 Before you begin installing Jigsaw Block Bedrock, you will need the following:
-- Minecraft Preview v1.20.80.22 (or higher)
+- Minecraft Preview v1.21.0.20 (or higher)
 - Manifest file with latest @minecraft/server version and @minecraft/server-ui version
 - Minecraft World with Holiday Creator Features and Beta API Enabled
 
@@ -28,7 +28,7 @@ Here is another example of what your behavior pack manifest dependencies should 
                 //Other dependencies...
 		{
 			"module_name": "@minecraft/server",
-			"version": "1.11.0-beta"
+			"version": "1.12.0-beta"
 		},
 		{
 			"module_name": "@minecraft/server-ui",
